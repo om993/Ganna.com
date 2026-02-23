@@ -1,0 +1,293 @@
+#nav-Container {
+    height: 60px;
+    width: 100%;
+    display: flex;
+
+}
+
+#nav2 {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    background-color: white;
+}
+
+.menu1 {
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    background-color: whitesmoke;
+    top: 0;
+    left: 0;
+}
+
+.opt {
+    margin-top: 20px;
+    margin-left: 20px;
+    /* background-color: aqua; */
+    width: 5%;
+
+}
+
+.search {
+    width: 30%;
+    height: inherit;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-left: 50px;
+    /* background-color: black; */
+}
+
+.logo {
+    height: inherit;
+    width: 11%;
+
+    /* background-color: aquamarine; */
+}
+
+.search>input {
+    width: 70%;
+    height: 35px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 0 10px 10px 0;
+    background-color: white;
+}
+
+.search>i {
+    background-color: white;
+    height: 35px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px 0 0 8px;
+
+}
+
+.login {
+    width: 50%;
+    display: flex;
+    justify-content: start;
+}
+
+.W {
+    height: 20px;
+    width: 40%;
+    margin-left: 30px;
+}
+
+.login {
+    display: flex;
+    justify-content: start;
+}
+
+.W>h5 {
+    height: 25px;
+    width: 250px;
+    font-size: small;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background-color: red;
+    color: white;
+    padding-top: 0px;
+}
+
+
+.g>h5 {
+    height: 20px;
+    width: 100px;
+    border: solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    color: red;
+    padding-top: 5px;
+}
+
+h5 {
+    align-items: end;
+}
+
+.icon {
+    margin-top: 25px;
+    margin-left: 10px;
+
+}
+
+.icon2 {
+    margin-top: 25px;
+    margin-left: 20px;
+    /* margin-right: 200px; */
+}
+
+.signup {
+    margin-left: 20px;
+}
+
+.menu {
+    height: 50px;
+    width: 100%;
+    /* border:none 1px white; */
+    display: flex;
+    justify-content: space-evenly;
+    font-size: small;
+    font-family: sans-serif;
+    /* position: fixed; */
+    background-color: white;
+
+}
+
+.add {
+    margin-top: 100px;
+}
+
+.TopCharts {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.div>img {
+    border-radius: 10px;
+    transition: 0.3s;
+
+}
+
+.div>img:hover {
+    transform: translateY(-10px);
+}
+
+.i {
+    height: 15px;
+    width: 15px;
+    border-radius: 0px;
+    padding-right: 9px;
+}
+
+.Recap {
+    display: flex;
+    justify-content: space-around;
+}
+
+#na>.na1 {
+    font-size: 30px;
+    text-align: center;
+}
+
+#na>.na2 {
+    margin-top: 0px;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: rgba(0, 0, 0, 0.364) solid 1px;
+}
+
+.apps>h3 {
+    height: 20px;
+    width: 100%;
+    display: block;
+    text-align: center;
+    background-color: aqua;
+
+}
+
+.apps {
+    display: flex;
+    justify-content: center;
+}
+
+.app1 {
+    height: 30px;
+    width: 150px;
+    margin-right: 20px;
+}
+
+.app1>img {
+    margin: 10px;
+    justify-content: space-between;
+}
+
+.app2>img {
+    margin: 10px;
+    justify-content: space-between;
+}
+
+.na3>p {
+    height: 40px;
+    text-align: center;
+    border-top: solid 1px grey;
+    border-bottom: solid 1px grey;
+    padding-top: 20px;
+}
+
+.bottom {
+    display: grid;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    grid-template-columns: repeat(4, 300px);
+    row-gap: 10px;
+}
+
+.div-2 {
+    height: 580px;
+    width: 350px;
+}
+
+.div-3 {
+    color: grey;
+}
+
+.v {
+    color: red;
+
+}
+
+.m {
+    font-size: 20px;
+}
+
+
+
+
+
+
+/*! footer */
+
+.div-4 {
+
+    text-align: center;
+    color: grey;
+    border-top: 1px solid gray;
+    padding: 10px 10px;
+
+}
+
+
+
+
+.view>h2>p {
+    text-align: end;
+    font-size: smaller;
+    color: red;
+    background-color: aqua;
+}
+
+
+.vi {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vi>h3 {
+    color: red;
+    margin-right: 10px;
+    font-size: medium;
+}
